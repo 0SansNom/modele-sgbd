@@ -1,0 +1,46 @@
+{
+ "pool_mb": 5000,
+ "results": [
+  {
+   "name": "exact : LRU + lectures parallèles, τ=0",
+   "policy": "lru",
+   "parallel": 4,
+   "tok_s": 2.6211760335414294,
+   "mb_tok": 150.263424,
+   "ios_tok": 55.888671875,
+   "stall_ms_tok": 170.5349092878805,
+   "experts_tok": 384.0,
+   "kl": 0.0,
+   "agree": 1.0,
+   "ppl": 3.3446576484250587
+  },
+  {
+   "name": "LRU planificateur τ=0.04",
+   "policy": "lru",
+   "parallel": 4,
+   "tau": 0.04,
+   "tok_s": 6.396600729761575,
+   "mb_tok": 27.609984,
+   "ios_tok": 10.37109375,
+   "stall_ms_tok": 37.294895963555064,
+   "experts_tok": 315.0234375,
+   "kl": 0.06452882751937984,
+   "agree": 0.939922480620155,
+   "ppl": 3.2268667755296057
+  },
+  {
+   "name": "LRU planificateur τ=0.06",
+   "policy": "lru",
+   "parallel": 4,
+   "tau": 0.06,
+   "tok_s": 7.444903307569416,
+   "mb_tok": 17.008704,
+   "ios_tok": 6.400390625,
+   "stall_ms_tok": 24.389544597738677,
+   "experts_tok": 283.541015625,
+   "kl": 0.2710755813953488,
+   "agree": 0.8488372093023255,
+   "ppl": 3.211270543153561
+  }
+ ]
+}

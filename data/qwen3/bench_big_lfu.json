@@ -1,0 +1,46 @@
+{
+ "pool_mb": 5000,
+ "results": [
+  {
+   "name": "exact : LFU + lectures parallèles, τ=0",
+   "policy": "lfu",
+   "parallel": 4,
+   "tok_s": 2.856852348915137,
+   "mb_tok": 208.99296,
+   "ios_tok": 77.64453125,
+   "stall_ms_tok": 159.79564612825925,
+   "experts_tok": 384.0,
+   "kl": 0.0,
+   "agree": 1.0,
+   "ppl": 3.3446576484250587
+  },
+  {
+   "name": "LFU planificateur τ=0.04",
+   "policy": "lfu",
+   "parallel": 4,
+   "tau": 0.04,
+   "tok_s": 6.147170404013352,
+   "mb_tok": 44.89344,
+   "ios_tok": 16.859375,
+   "stall_ms_tok": 50.28573314427831,
+   "experts_tok": 304.5546875,
+   "kl": 0.08499878875968993,
+   "agree": 0.9244186046511628,
+   "ppl": 3.1253143924780273
+  },
+  {
+   "name": "LFU planificateur τ=0.06",
+   "policy": "lfu",
+   "parallel": 4,
+   "tau": 0.06,
+   "tok_s": 3.9061952206229433,
+   "mb_tok": 23.79456,
+   "ios_tok": 8.947265625,
+   "stall_ms_tok": 45.309794019885885,
+   "experts_tok": 274.29296875,
+   "kl": 0.2560562015503876,
+   "agree": 0.8701550387596899,
+   "ppl": 3.347900166492527
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+stock mlx-lm, all 3.6 GB of experts in RAM: 126.4 tok/s
+2 cache LFU (rappel)                         15.2 tok/s   147.4 MB/tok   32.9 IO/tok  attente  38.2 ms/tok  experts 128.0  3 bits  0.0%  préch. utiles    0%  KL 0.0006  accord  99.7%
+A LFU + lectures parallèles                  21.8 tok/s   147.4 MB/tok   32.9 IO/tok  attente  26.7 ms/tok  experts 128.0  3 bits  0.0%  préch. utiles    0%  KL 0.0006  accord  99.7%
+B A + planificateur τ=0.04                   37.3 tok/s    68.5 MB/tok   14.9 IO/tok  attente  13.1 ms/tok  experts 105.1  3 bits  0.0%  préch. utiles    0%  KL 0.0687  accord  91.3%
+C B + versions 4/3 bits                      38.2 tok/s    68.5 MB/tok   14.9 IO/tok  attente  12.6 ms/tok  experts 105.1  3 bits  0.0%  préch. utiles    0%  KL 0.0687  accord  91.3%
+D C + préchargement prudent                  38.5 tok/s    68.8 MB/tok   15.3 IO/tok  attente  12.3 ms/tok  experts 105.2  3 bits  0.0%  préch. utiles  100%  KL 0.0652  accord  91.8%
+E C + promotion + préchauffage               29.3 tok/s    74.1 MB/tok   16.1 IO/tok  attente  17.4 ms/tok  experts 104.2  3 bits  0.0%  préch. utiles    0%  KL 0.0834  accord  91.3%
+F C avec τ=0.06                              50.3 tok/s    31.7 MB/tok    7.4 IO/tok  attente   7.3 ms/tok  experts  93.4  3 bits  0.0%  préch. utiles    0%  KL 0.3132  accord  83.9%
+G C avec τ=0.08                              61.5 tok/s    17.8 MB/tok    4.7 IO/tok  attente   4.5 ms/tok  experts  87.5  3 bits  0.7%  préch. utiles    0%  KL 0.5995  accord  76.1%

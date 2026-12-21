@@ -1,0 +1,8 @@
+# Model weights and expert stores: tens of GB, rebuilt by the scripts
+models/
+data/store/
+data/*/store/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store

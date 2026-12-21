@@ -1,0 +1,58 @@
+{
+ "pool_mb": 5000,
+ "results": [
+  {
+   "name": "exact : LFU + lectures parallèles, τ=0",
+   "policy": "lfu",
+   "parallel": 4,
+   "tok_s": 5.972276069316594,
+   "mb_tok": 208.99296,
+   "ios_tok": 77.64453125,
+   "stall_ms_tok": 83.29177077496297,
+   "experts_tok": 384.0,
+   "kl": 0.0,
+   "agree": 1.0,
+   "ppl": 3.3446576484250587
+  },
+  {
+   "name": "naïf : LRU, lecture à la demande, τ=0",
+   "policy": "lru",
+   "tok_s": 5.3006261644905175,
+   "mb_tok": 150.263424,
+   "ios_tok": 55.888671875,
+   "stall_ms_tok": 96.27151030110781,
+   "experts_tok": 384.0,
+   "kl": 0.0,
+   "agree": 1.0,
+   "ppl": 3.3446576484250587
+  },
+  {
+   "name": "planificateur τ=0.04",
+   "policy": "lfu",
+   "parallel": 4,
+   "tau": 0.04,
+   "tok_s": 13.912769840388512,
+   "mb_tok": 44.89344,
+   "ios_tok": 16.859375,
+   "stall_ms_tok": 24.63376732123379,
+   "experts_tok": 304.5546875,
+   "kl": 0.08499878875968993,
+   "agree": 0.9244186046511628,
+   "ppl": 3.1253143924780273
+  },
+  {
+   "name": "planificateur τ=0.06",
+   "policy": "lfu",
+   "parallel": 4,
+   "tau": 0.06,
+   "tok_s": 19.820680130170693,
+   "mb_tok": 23.79456,
+   "ios_tok": 8.947265625,
+   "stall_ms_tok": 13.122987927886243,
+   "experts_tok": 274.29296875,
+   "kl": 0.2560562015503876,
+   "agree": 0.8701550387596899,
+   "ppl": 3.347900166492527
+  }
+ ]
+}

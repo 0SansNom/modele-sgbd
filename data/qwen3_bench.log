@@ -1,0 +1,4 @@
+exact : LFU + lectures parallèles, τ=0     6.0 tok/s   209.0 MB/tok  attente   83.3 ms/tok  experts 384.0  KL 0.0000  accord 100.0%
+naïf : LRU, lecture à la demande, τ=0      5.3 tok/s   150.3 MB/tok  attente   96.3 ms/tok  experts 384.0  KL 0.0000  accord 100.0%
+planificateur τ=0.04                      13.9 tok/s    44.9 MB/tok  attente   24.6 ms/tok  experts 304.6  KL 0.0850  accord  92.4%
+planificateur τ=0.06                      19.8 tok/s    23.8 MB/tok  attente   13.1 ms/tok  experts 274.3  KL 0.2561  accord  87.0%
